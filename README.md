@@ -23,3 +23,7 @@ Burrow was built as a Claude artifact, and Claude writes and marks the new mater
 | Progress | Saved to your Claude account | Saved in that browser only |
 
 Progress does not move between the two.
+
+## Installing it on a phone
+
+Open the GitHub Pages site in Chrome, then use the menu and choose **Add to Home screen**. It works offline after the first visit.

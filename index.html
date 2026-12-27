@@ -3,6 +3,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Burrow</title>
 <meta name="claude:search" content="Burrow is a learning app in the style of a language-lesson game, for any topic. You type a subject and it digs out a course of short lessons with quizzes, matching, ordering and fill-the-gap questions, plus explain-it-yourself answers that Claude marks, XP, a streak, a searchable jargon bank and spaced review. A Decode tab takes a pasted post or screenshot, explains its jargon and turns it into lessons. It opens on a course about AI. The path is a tunnel winding down through coloured layers of earth, guided by a mole in a yellow helmet, with treasures that light up as lessons are finished.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-192.png">
+<meta name="theme-color" content="#fffdf8" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#1d1518" media="(prefers-color-scheme: dark)">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap">
 <style>
 :root{color-scheme:light dark;--bg:light-dark(#fffdf8,#1d1518);--ink:light-dark(#33201c,#f8ece2);--soft:light-dark(#735c54,#c4aea3);--line:light-dark(#e6d8cb,#46343a);--card:light-dark(#fff,#2a1f23);--sky:light-dark(#9fdcf5,#1b2a55);--clay:#b14e27;--gold:#ffc838;--coral:#e8432e;--good:light-dark(#11743f,#6fdc9d);--goodbg:light-dark(#d9f5e3,#143a27);--bad:light-dark(#b02a1a,#ff9d8d);--badbg:light-dark(#fde2dc,#4a1d18)}
@@ -501,4 +504,5 @@ const hot=self.claude?.hot;hot?.snapshot?.(()=>({tab,run,f:[$('topic').value,$('
 hot?.ready?hot.ready(start):start(hot?.data);
 }
 </script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});</script>
 </body></html>
