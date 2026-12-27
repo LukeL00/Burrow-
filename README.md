@@ -6,6 +6,9 @@ A bite-sized learning app for any topic. Lessons run down a tunnel through layer
 - **Decode:** paste a confusing post or add a screenshot, get the jargon explained, and turn it into lessons
 - **Topics:** type any subject and get a course
 - **Review:** spaced repetition, plus a searchable jargon bank
+- **Quick dig:** 60 seconds, as many right as you can
+- **Rewards:** XP, levels, daily quests with a chest, and a streak that forgives one missed day a week
+- **Sound:** effects made in the browser, with a mute button
 
 ## Running it
 
