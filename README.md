@@ -20,7 +20,7 @@ Burrow was built as a Claude artifact, and Claude writes and marks the new mater
 
 | | In Claude | On its own |
 |---|---|---|
-| All 18 built-in lessons, review, streak and XP | Yes | Yes |
+| All 30 built-in lessons, review, streak and XP | Yes | Yes |
 | Explain-it-yourself answers | Marked by Claude | You mark yourself against a model answer |
 | New topics, Decode, follow-up questions, replacement questions | Yes | No |
 | Progress | Saved to your Claude account | Saved in that browser only |
