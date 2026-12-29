@@ -1,6 +1,6 @@
 // Keeps Burrow working offline. The newest version is used whenever there is a connection.
 // Other apps on the same github.io address share this storage, so only touch caches named burrow-.
-const CACHE = 'burrow-v1';
+const CACHE = 'burrow-v2';
 const FILES = ['./', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
